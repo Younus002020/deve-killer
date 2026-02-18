@@ -1,0 +1,2 @@
+# deve-killer
+CC killer
